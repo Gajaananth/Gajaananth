@@ -7,6 +7,10 @@ from glass import *
 
 USER = os.environ.get("PROFILE_USER", "Gajaananth")
 OUT = os.path.join(os.path.dirname(__file__), "..", "assets")
+SRI_LANKA_TIMEZONE = dt.timezone(dt.timedelta(hours=5, minutes=30))
+
+def local_today():
+    return dt.datetime.now(SRI_LANKA_TIMEZONE).date().isoformat()
 
 def gql(query, token):
     req = urllib.request.Request("https://api.github.com/graphql",
@@ -28,7 +32,7 @@ def fetch(token):
     longest = run = 0
     for _,c in days:
         run = run+1 if c else 0; longest = max(longest, run)
-    today = dt.date.today().isoformat(); cur = 0
+    today = local_today(); cur = 0
     for date,c in reversed([d for d in days if d[0] <= today]):
         if c: cur += 1
         elif date == today: continue
@@ -86,7 +90,7 @@ def streak_svg(s):
 
 def demo():
     return dict(repos=22, followers=2, stars=0, total=921, longest=16, current=1,
-                langs=[], updated=dt.date.today().isoformat())
+                langs=[], updated=local_today())
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
