@@ -2,7 +2,9 @@ import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from glass import *
 A = os.path.join(os.path.dirname(__file__), "..", "assets")
-def w(name, s): open(os.path.join(A, name), "w").write(s)
+def w(name, s):
+    with open(os.path.join(A, name), "w", encoding="utf-8") as f:
+        f.write(s)
 
 # ---------- banner ----------
 def banner():
@@ -135,7 +137,6 @@ w("divider.svg",divider()); w("footer.svg",footer())
 w("card-selva.svg",card("s","🚨","Selva NaDhanam","DISASTER-RESILIENT SOS APP",["Disaster-ready SOS app with a 10-layer","fail-safe communication system for when","connectivity is unreliable."],["Flutter","Django","Dart"],"#f87171","#fb923c","view on GitHub"))
 w("card-gvc.svg",card("g","💼","GVC Agro","FINANCE PLATFORM / PRODUCTION",["Full-stack platform managing loans, savings,","customers and branches. Production software","built for real business operations."],["React","TypeScript","Node.js","PostgreSQL"],"#34d399","#38bdf8"))
 w("card-karuppu.svg",card("k","🤖","Karuppu","AI WORKSPACE",["AI-powered workspace for managing tasks","and automating repetitive workflows,","cutting manual busywork."],["React","TypeScript","AI"],"#a78bfa","#38bdf8"))
-w("card-treatooo.svg",card("t2","🏨","Treatooo Hotels","HOSPITALITY PLATFORM",["Web platform for hotel groups with multiple","properties, with a consistent brand presence","and a smooth booking flow."],["React","Django"],"#fbbf24","#f472b6"))
 w("card-dearo.svg",card("d2","📍","Dearo Backend","FIELD VISIT APP / API",["Backend service powering an app built","for field visits, written in Python."],["Python","API"],"#22d3ee","#818cf8","view on GitHub"))
-w("card-more.svg",card("m","✨","22 Repositories","EXPLORE THE REST",["More experiments, client builds and","learning projects live on my GitHub.","Come take a look."],["github.com/Gajaananth"],"#e879f9","#38bdf8"))
+w("card-more.svg",card("m","✨","All Projects","PROJECT DIRECTORY",["Browse project source, live demos and","experiments in the complete directory.","Explore more on GitHub."],["github.com/Gajaananth"],"#e879f9","#38bdf8"))
 print("built")

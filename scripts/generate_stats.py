@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Generates assets/stats.svg and assets/languages.svg for the profile README.
-Run by GitHub Actions daily (needs GH_TOKEN). `--demo` writes the starter files offline."""
+"""Generates live GitHub activity assets for the profile README.
+GitHub Actions refreshes them every six hours and on profile updates."""
 import os, sys, json, datetime as dt, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 from glass import *
@@ -92,8 +92,8 @@ if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     demo_mode = "--demo" in sys.argv
     s = demo() if demo_mode else fetch(os.environ["GH_TOKEN"])
-    open(os.path.join(OUT,"stats.svg"),"w").write(stats_svg(s))
-    open(os.path.join(OUT,"streak.svg"),"w").write(streak_svg(s))
+    open(os.path.join(OUT,"stats.svg"),"w",encoding="utf-8").write(stats_svg(s))
+    open(os.path.join(OUT,"streak.svg"),"w",encoding="utf-8").write(streak_svg(s))
     if demo_mode:  # starter card: pinned-repo languages only, no invented percentages
         b = panel("l",14,14,552,232) + f'<text x="40" y="52" font-family="{FONT}" font-size="13" letter-spacing="2" fill="#94a3b8">PRIMARY LANGUAGES</text>'
         x = 40
@@ -103,7 +103,7 @@ if __name__ == "__main__":
                   f'<circle cx="{x+16}" cy="104" r="4" fill="{c}"/><text x="{x+28}" y="109" font-family="{MONO}" font-size="14" fill="#e2e8f0">{n}</text>')
             x += w+12
         b += f'<text x="40" y="170" font-family="{FONT}" font-size="14" fill="#94a3b8">Live language breakdown appears here after the</text><text x="40" y="192" font-family="{FONT}" font-size="14" fill="#94a3b8">profile workflow runs for the first time.</text>'
-        open(os.path.join(OUT,"languages.svg"),"w").write(scene("l",580,260,"#a78bfa","#38bdf8",b))
+        open(os.path.join(OUT,"languages.svg"),"w",encoding="utf-8").write(scene("l",580,260,"#a78bfa","#38bdf8",b))
     else:
-        open(os.path.join(OUT,"languages.svg"),"w").write(langs_svg(s))
+        open(os.path.join(OUT,"languages.svg"),"w",encoding="utf-8").write(langs_svg(s))
     print("ok", {k:v for k,v in s.items() if k!="langs"})
