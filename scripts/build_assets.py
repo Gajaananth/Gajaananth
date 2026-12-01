@@ -1,4 +1,4 @@
-import os, sys
+import base64, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from glass import *
 A = os.path.join(os.path.dirname(__file__), "..", "assets")
@@ -48,6 +48,43 @@ def card(uid, icon, title, tag, lines, tags, c1, c2, footer_text=None):
     if footer_text:
         b += f'<text x="{W-40}" y="224" text-anchor="end" font-family="{MONO}" font-size="12" fill="{c1}">{esc(footer_text)}</text>'
     return scene(uid,W,H,c1,c2,b,orbs=[(90,40,70,c1,0.55),(500,230,80,c2,0.5)])
+
+# ---------- credential gallery ----------
+def certifications():
+    W,H=1200,1160
+    items=[
+        ("cloud-vision.png","VISION API","#38bdf8"),
+        ("iam-roles.png","IAM ROLES","#a78bfa"),
+        ("speech-language.png","SPEECH + LANGUAGE","#34d399"),
+        ("cloud-compute.png","CLOUD COMPUTE","#fbbf24"),
+        ("document-ai.png","DOCUMENT AI","#f472b6"),
+        ("ai-studio.png","GOOGLE AI STUDIO","#38bdf8"),
+        ("appsheet.png","APPSHEET","#fb923c"),
+        ("bigquery.png","BIGQUERY","#34d399"),
+        ("apps-script-appsheet.png","APPS SCRIPT","#a78bfa"),
+    ]
+    b=""
+    card_w,card_h=360,360
+    image_size=240
+    for i,(filename,title,accent) in enumerate(items):
+        x=20+(i%3)*400
+        y=20+(i//3)*380
+        image_x=x+(card_w-image_size)//2
+        image_y=y+55
+        image_path=os.path.join(A,"badges",filename)
+        with open(image_path,"rb") as image_file:
+            data=base64.b64encode(image_file.read()).decode("ascii")
+        clip=f"badgeclip{i}"
+        b+=panel("certs",x,y,card_w,card_h,24)
+        b+=(f'<circle cx="{x+30}" cy="{y+34}" r="4" fill="{accent}"/>'
+            f'<text x="{x+44}" y="{y+38}" font-family="{FONT}" font-size="12" font-weight="600" letter-spacing="1.5" fill="{accent}">GOOGLE CLOUD</text>'
+            f'<text x="{x+card_w-24}" y="{y+38}" text-anchor="end" font-family="{MONO}" font-size="11" fill="#64748b">{i+1:02d} / 09</text>'
+            f'<defs><clipPath id="{clip}"><rect x="{image_x}" y="{image_y}" width="{image_size}" height="{image_size}" rx="16"/></clipPath></defs>'
+            f'<rect x="{image_x}" y="{image_y}" width="{image_size}" height="{image_size}" rx="16" fill="#fff" fill-opacity="0.08" stroke="#fff" stroke-opacity="0.32"/>'
+            f'<image href="data:image/png;base64,{data}" x="{image_x}" y="{image_y}" width="{image_size}" height="{image_size}" preserveAspectRatio="xMidYMid meet" clip-path="url(#{clip})"/>'
+            f'<text x="{x+card_w/2}" y="{y+330}" text-anchor="middle" font-family="{FONT}" font-size="13" font-weight="600" letter-spacing="1.2" fill="#e2e8f0">{title}</text>')
+    return scene("certs",W,H,"#38bdf8","#a78bfa",b,
+                 orbs=[(120,120,100,"#38bdf8",0.45),(1080,560,120,"#7c3aed",0.4),(160,1040,100,"#34d399",0.35)],blur=36)
 
 # ---------- "now" strip ----------
 def now():
@@ -201,6 +238,7 @@ projects = [
       "and other mushroom products."],
      ["React", "JavaScript", "Vite"], "#34d399", "#a3e635"),
 ]
+w("certifications.svg",certifications())
 for uid, icon, title, tag, lines, tags, c1, c2 in projects:
     w(f"card-{uid}.svg", card(uid, icon, title, tag, lines, tags, c1, c2))
 print("built")
