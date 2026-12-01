@@ -129,23 +129,25 @@ I'm a **freelance AI and full-stack developer** and a **BIT (R) undergraduate at
 
 View all credentials on [Credly](https://www.credly.com/users/nadarasa-gajaananth/badges/credly).
 
-<table>
-  <tr>
-    <td align="center"><a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/cloud-vision.png" width="140" alt="Analyze Images with the Cloud Vision API" /></a><br/><sub>Analyze Images with the Cloud Vision API</sub></td>
-    <td align="center"><a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/iam-roles.png" width="140" alt="Configure Service Accounts and IAM Roles for Google Cloud" /></a><br/><sub>Configure Service Accounts and IAM Roles for Google Cloud</sub></td>
-    <td align="center"><a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/speech-language.png" width="140" alt="Implement Speech and Language Solutions with Pre trained APIs" /></a><br/><sub>Implement Speech and Language Solutions with Pre trained APIs</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/cloud-compute.png" width="140" alt="The Basics of Google Cloud Compute" /></a><br/><sub>The Basics of Google Cloud Compute</sub></td>
-    <td align="center"><a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/document-ai.png" width="140" alt="Automate Data Capture at Scale with Document AI" /></a><br/><sub>Automate Data Capture at Scale with Document AI</sub></td>
-    <td align="center"><a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/ai-studio.png" width="140" alt="Develop AI Powered Prototypes in Google AI Studio" /></a><br/><sub>Develop AI Powered Prototypes in Google AI Studio</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/appsheet.png" width="140" alt="App Building with AppSheet" /></a><br/><sub>App Building with AppSheet</sub></td>
-    <td align="center"><a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/bigquery.png" width="140" alt="Derive Insights from BigQuery Data" /></a><br/><sub>Derive Insights from BigQuery Data</sub></td>
-    <td align="center"><a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/apps-script-appsheet.png" width="140" alt="Develop with Apps Script and AppSheet" /></a><br/><sub>Develop with Apps Script and AppSheet</sub></td>
-  </tr>
-</table>
+<div align="center">
+<sub>Google Cloud skill badges across AI, data, cloud infrastructure and app development</sub>
+
+<p>
+  <a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/cloud-vision.png" width="170" alt="Analyze Images with the Cloud Vision API" /></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/iam-roles.png" width="170" alt="Configure Service Accounts and IAM Roles for Google Cloud" /></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/speech-language.png" width="170" alt="Implement Speech and Language Solutions with Pre trained APIs" /></a>
+</p>
+<p>
+  <a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/cloud-compute.png" width="170" alt="The Basics of Google Cloud Compute" /></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/document-ai.png" width="170" alt="Automate Data Capture at Scale with Document AI" /></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/ai-studio.png" width="170" alt="Develop AI Powered Prototypes in Google AI Studio" /></a>
+</p>
+<p>
+  <a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/appsheet.png" width="170" alt="App Building with AppSheet" /></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/bigquery.png" width="170" alt="Derive Insights from BigQuery Data" /></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/badges/apps-script-appsheet.png" width="170" alt="Develop with Apps Script and AppSheet" /></a>
+</p>
+</div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
