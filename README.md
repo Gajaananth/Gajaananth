@@ -44,16 +44,16 @@ I'm a **freelance AI and full-stack developer** and a **BIT (R) undergraduate at
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Gajaananth/GVC_frontend"><img src="./assets/card-gvc.svg" width="100%" alt="GVC Agro finance platform" /></a><br/>
-      <sub><a href="https://github.com/Gajaananth/GVC_frontend">Frontend</a> · <a href="https://github.com/Gajaananth/GVC_backend">Backend</a> · <a href="https://gvcgro.vercel.app/">Live site</a></sub>
+      <sub><a href="https://github.com/Gajaananth/GVC_frontend">Frontend</a> · <a href="https://github.com/Gajaananth/GVC_backend">Backend</a> · <a href="https://gvcagro.vercel.app/">Live site</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Gajaananth/TZGrowthOs"><img src="./assets/card-growthos.svg" width="100%" alt="Tradiq Zium GrowthOS AI retail copilot" /></a><br/>
-      <sub><a href="https://github.com/Gajaananth/TZGrowthOs">Source</a> · <a href="https://tradiq-zium-growthos.web.app/">Competition demo</a></sub>
+      <sub><a href="https://github.com/Gajaananth/TZGrowthOs">Source</a> · Google Cloud AI Builder Cup 2026<br/>Retail and Commerce · Intelligent Customer and Business Experiences · <a href="https://tradiq-zium-growthos.web.app/">Competition demo</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Gajaananth/Scl_Finder_TZT"><img src="./assets/card-school.svg" width="100%" alt="Grade 1 School Finder" /></a><br/>
+      <a href="https://github.com/Gajaananth/Scl_Finder_TZT"><img src="./assets/card-school.svg" width="100%" alt="Grade 1 admissions finder for St. Cecilia's Girls' College" /></a><br/>
       <sub><a href="https://github.com/Gajaananth/Scl_Finder_TZT">Source</a> · <a href="https://stcgc.vercel.app/">Live site</a></sub>
     </td>
     <td width="50%" valign="top">
@@ -63,7 +63,7 @@ I'm a **freelance AI and full-stack developer** and a **BIT (R) undergraduate at
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Gajaananth/Selva_NaDhanam"><img src="./assets/card-selva.svg" width="100%" alt="Selva NaDhanam disaster-resilient SOS app" /></a><br/>
+      <a href="https://github.com/Gajaananth/Selva_NaDhanam"><img src="./assets/card-selva.svg" width="100%" alt="Selva NaDhanam emergency SOS prototype" /></a><br/>
       <sub><a href="https://github.com/Gajaananth/Selva_NaDhanam">Source</a></sub>
     </td>
     <td width="50%" valign="top">
@@ -73,40 +73,33 @@ I'm a **freelance AI and full-stack developer** and a **BIT (R) undergraduate at
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Gajaananth/TRADIQ_ZIUM_TECHS"><img src="./assets/card-tradiq.svg" width="100%" alt="TRADIQ ZIUM TECHS business website" /></a><br/>
+      <a href="https://github.com/Gajaananth/TRADIQ_ZIUM_TECHS"><img src="./assets/card-tradiq.svg" width="100%" alt="TRADIQ ZIUM TECHS company website and animated ZIUM Alpha guide" /></a><br/>
       <sub><a href="https://github.com/Gajaananth/TRADIQ_ZIUM_TECHS">Source</a> · <a href="https://tradiqzium.vercel.app/">Live site</a></sub>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Gajaananth/TRADIQ_ZIUM_TECHS"><img src="./assets/card-companion.svg" width="100%" alt="ZIUM Companion AI support assistant" /></a><br/>
-      <sub><a href="https://github.com/Gajaananth/TRADIQ_ZIUM_TECHS">Source</a></sub>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Gajaananth/aurelia-coffee"><img src="./assets/card-aurelia.svg" width="100%" alt="Aurelia Coffee interactive 3D storefront" /></a><br/>
       <sub><a href="https://github.com/Gajaananth/aurelia-coffee">Source</a> · <a href="https://aurelia-coffee-gajaananth08.web.app/">Live site</a></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Gajaananth/acceseries"><img src="./assets/card-acceseries.svg" width="100%" alt="Acceseries Retail Operations platform" /></a><br/>
       <sub><a href="https://github.com/Gajaananth/acceseries">Source</a> · <a href="https://acceseries.vercel.app/">Live site</a></sub>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gajaananth/supermarket"><img src="./assets/card-buyme.svg" width="100%" alt="BuyMe multi app grocery delivery prototype" /></a><br/>
+      <sub><a href="https://github.com/Gajaananth/supermarket">Source</a> · <a href="https://supermarket-admin-web.vercel.app/">Demo</a></sub>
+    </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Gajaananth/supermarket"><img src="./assets/card-buyme.svg" width="100%" alt="BuyMe multi-store grocery platform" /></a><br/>
-      <sub><a href="https://github.com/Gajaananth/supermarket">Source</a> · <a href="https://supermarket-admin-web.vercel.app/">Live site</a></sub>
-    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Gajaananth/cakebloom"><img src="./assets/card-cakebloom.svg" width="100%" alt="Cake Bloom online cake store" /></a><br/>
       <sub><a href="https://github.com/Gajaananth/cakebloom">Source</a> · <a href="https://cakebloom.vercel.app/">Live site</a></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Gajaananth/lanka_mushroom"><img src="./assets/card-mushroom.svg" width="100%" alt="Lanka Mushroom storefront" /></a><br/>
       <sub><a href="https://github.com/Gajaananth/lanka_mushroom">Source</a></sub>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 </div>
