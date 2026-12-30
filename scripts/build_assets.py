@@ -86,6 +86,25 @@ def certifications():
     return scene("certs",W,H,"#38bdf8","#a78bfa",b,
                  orbs=[(120,120,100,"#38bdf8",0.45),(1080,560,120,"#7c3aed",0.4),(160,1040,100,"#34d399",0.35)],blur=36)
 
+# ---------- achievement cards ----------
+def achievement_card(uid, filename, label, title, detail, c1, c2):
+    W,H=400,440
+    image_path=os.path.join(A,"achievements",filename)
+    with open(image_path,"rb") as image_file:
+        data=base64.b64encode(image_file.read()).decode("ascii")
+    clip=f"achievementclip{uid}"
+    image_x,image_y,image_w,image_h=28,72,344,242
+    b=(panel(uid,14,14,W-28,H-28,24)
+       +f'<circle cx="40" cy="42" r="4" fill="{c1}"/>'
+       +f'<text x="52" y="46" font-family="{MONO}" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="{c1}">{esc(label)}</text>'
+       +f'<defs><clipPath id="{clip}"><rect x="{image_x}" y="{image_y}" width="{image_w}" height="{image_h}" rx="16"/></clipPath></defs>'
+       +f'<rect x="{image_x}" y="{image_y}" width="{image_w}" height="{image_h}" rx="16" fill="#fff" fill-opacity="0.08" stroke="#fff" stroke-opacity="0.32"/>'
+       +f'<image href="data:image/webp;base64,{data}" x="{image_x}" y="{image_y}" width="{image_w}" height="{image_h}" preserveAspectRatio="xMidYMid meet" clip-path="url(#{clip})"/>'
+       +f'<text x="{W/2}" y="348" text-anchor="middle" font-family="{FONT}" font-size="20" font-weight="700" fill="#fff">{esc(title)}</text>'
+       +f'<text x="{W/2}" y="382" text-anchor="middle" font-family="{FONT}" font-size="13" fill="#94a3b8">{esc(detail)}</text>')
+    return scene(uid,W,H,c1,c2,b,
+                 orbs=[(55,55,55,c1,0.45),(345,390,65,c2,0.42)],blur=30)
+
 # ---------- "now" strip ----------
 def now():
     W,H=1200,150
@@ -234,6 +253,12 @@ projects = [
      ["React", "JavaScript", "Vite"], "#34d399", "#a3e635"),
 ]
 w("certifications.svg",certifications())
+w("achievement-builder-cup.svg",achievement_card("builder-cup","ai-builder-cup-2026.webp",
+    "GOOGLE CLOUD x HACK2SKILL","AI Builder Cup 2026","Project submitted, 27 Dec 2026","#38bdf8","#a78bfa"))
+w("achievement-orchestrate.svg",achievement_card("orchestrate","orchestrate-rank-certificate.webp",
+    "HACKERRANK","Orchestrate, December 2026","AI agent, final rank #561 of 4,459","#34d399","#38bdf8"))
+w("achievement-genai-apac.svg",achievement_card("genai-apac","genai-apac-builder-2026.webp",
+    "GOOGLE CLOUD x HACK2SKILL","Gen AI APAC Builder 2026","Featured builder","#fbbf24","#a78bfa"))
 for uid, icon, title, tag, lines, tags, c1, c2 in projects:
     w(f"card-{uid}.svg", card(uid, icon, title, tag, lines, tags, c1, c2))
 print("built")

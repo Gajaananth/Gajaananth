@@ -128,6 +128,27 @@ View all credentials on [Credly](https://www.credly.com/users/nadarasa-gajaanant
 <a href="https://www.credly.com/users/nadarasa-gajaananth/badges/credly"><img src="./assets/certifications.svg" width="100%" alt="Nine Google Cloud badges displayed in rounded glass cards" /></a>
 </div>
 
+### Competitions and Hackathons
+
+<div align="center">
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://certificate.hack2skill.com/claim/96e3b4feb74af46969a78a01271bfc154d7d1983c7db0879ba3304cfa8f3ded5"><img src="./assets/achievement-builder-cup.svg" width="100%" alt="AI Builder Cup 2026 achievement card" /></a><br/>
+      <sub><a href="https://certificate.hack2skill.com/claim/96e3b4feb74af46969a78a01271bfc154d7d1983c7db0879ba3304cfa8f3ded5">Verify certificate</a> · Certificate ID 2026H2S12GCAIBCPS-P02380 · <a href="https://github.com/Gajaananth/TZGrowthOs">Project</a></sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/achievement-orchestrate.svg" width="100%" alt="Orchestrate December 2026 HackerRank achievement card" /><br/>
+      <sub>Built and deployed an AI agent.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="./assets/achievement-genai-apac.svg" width="100%" alt="Gen AI APAC Builder 2026 achievement card" /><br/>
+      <sub>Featured builder.</sub>
+    </td>
+  </tr>
+</table>
+</div>
+
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## GitHub Activity
